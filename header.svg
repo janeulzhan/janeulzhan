@@ -272,5 +272,5 @@ Computed by tools/make_header.py, not drawn by hand.
 </g>
 <path class="p" d="M47.0,51.0 L63.0,67.0 L79.0,83.0 L95.0,83.0 L111.0,99.0 L127.0,115.0 L143.0,131.0 L159.0,131.0 L175.0,131.0 L191.0,131.0 L207.0,131.0 L223.0,131.0 L239.0,131.0 L255.0,147.0 L271.0,163.0 L287.0,163.0 L303.0,163.0 L319.0,163.0 L335.0,163.0 L351.0,163.0 L367.0,163.0 L383.0,163.0 L399.0,163.0 L415.0,179.0" fill="none" stroke="#cf7a45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/>
 <text class="t" x="486" y="104" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="30" font-weight="600" fill="#7b8a9e" textLength="310" lengthAdjust="spacingAndGlyphs">ulzhan khamidolla</text>
-<text class="t t2" x="486" y="140" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="28" fill="#7b8a9e" fill-opacity="0.75" textLength="308" lengthAdjust="spacingAndGlyphs">cs + mcb, berkeley '29</text>
+<text class="t t2" x="486" y="140" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="28" fill="#7b8a9e" fill-opacity="0.75" textLength="308" lengthAdjust="spacingAndGlyphs"> uc berkeley '29</text>
 </svg>
