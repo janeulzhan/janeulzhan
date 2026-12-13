@@ -1,11 +1,9 @@
 ![Ulzhan (Jane) Khamidolla, Berkeley'29](header.svg)
 
-I build things where the hard part is the algorithm, usually somewhere between computer science and
-biology. Computer Science and Molecular and Cell Biology at UC Berkeley, class of 2029.
+I build things where the hard part is the algorithm. at UC Berkeley, class of 2029.
 
 Won Anthropic's Hack with Claude. Top 5 of 94 teams at the MongoDB AI hackathon with Rehearsal Room,
-a voice tool for rehearsing hard conversations. Co-founded a startup that interviewed with Y
-Combinator for S26, currently in stealth.
+a voice tool for rehearsing hard conversations. 
 
 ## Selected work
 
