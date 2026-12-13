@@ -2,7 +2,7 @@
 
 I build things where the hard part is the algorithm. at UC Berkeley, class of 2029.
 
-Won Anthropic's Hack with Claude. Top 5 of 94 teams at the MongoDB AI hackathon with Rehearsal Room,
+Won at HackHarvard (1st, daytona),  Anthropic's Hack with Claude (1st). also top 5 of 94 teams at the MongoDB AI hackathon with Rehearsal Room,
 a voice tool for rehearsing hard conversations. 
 
 ## Selected work
